@@ -46,7 +46,7 @@ jobs:
         with:
           repository: cloudnative-pg/artifacts
           path: artifacts
-      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # ratchet:jdx/mise-action@v5.6.0
+      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # ratchet:jdx/mise-action@v5.6.2
       - name: Update template
         run: mise run update-template
       - id: "auth"
